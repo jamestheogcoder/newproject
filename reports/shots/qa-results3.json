@@ -1,0 +1,28 @@
+{
+  "home_1280": {
+    "lcp": [
+      {
+        "startTime": 260,
+        "size": 361536,
+        "element": "IMG "
+      }
+    ],
+    "cls": 0.0004385405646430122,
+    "err": null,
+    "entriesLcp": [],
+    "entriesCls": 0
+  },
+  "home_360": {
+    "lcp": [
+      {
+        "startTime": 176,
+        "size": 67240,
+        "element": "IMG "
+      }
+    ],
+    "cls": 0.028866639231824417,
+    "err": null,
+    "entriesLcp": [],
+    "entriesCls": 0
+  }
+}

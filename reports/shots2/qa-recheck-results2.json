@@ -1,0 +1,107 @@
+{
+ "natural_probe": {
+  "assets/img/hero-tea-640.jpg": {
+   "naturalW": 640,
+   "naturalH": 854,
+   "complete": true
+  },
+  "assets/img/hero-tea.jpg": {
+   "naturalW": 1000,
+   "naturalH": 1334,
+   "complete": true
+  },
+  "assets/img/cup-top-600.jpg": {
+   "naturalW": 600,
+   "naturalH": 800,
+   "complete": true
+  },
+  "assets/img/cup-top.jpg": {
+   "naturalW": 900,
+   "naturalH": 1200,
+   "complete": true
+  },
+  "assets/img/lake-sunset.jpg": {
+   "naturalW": 1200,
+   "naturalH": 800,
+   "complete": true
+  },
+  "heroImg": {
+   "naturalW": 360,
+   "naturalH": 480,
+   "currentSrc": "hero-tea-640.jpg"
+  },
+  "viewport": {
+   "w": 360,
+   "dpr": 1
+  }
+ },
+ "lake_hills_after_scroll": {
+  "complete": true,
+  "naturalW": 1200,
+  "naturalH": 900,
+  "currentSrc": "http://127.0.0.1:8125/assets/img/lake-hills.jpg"
+ },
+ "footer_geometry_360": [
+  {
+   "text": "Home",
+   "liH": 42.3,
+   "aH": 20,
+   "aW": 48,
+   "liPad": "8px/8px",
+   "aDisplay": "inline"
+  },
+  {
+   "text": "Menu",
+   "liH": 42.3,
+   "aH": 20,
+   "aW": 45,
+   "liPad": "8px/8px",
+   "aDisplay": "inline"
+  },
+  {
+   "text": "Contact",
+   "liH": 42.3,
+   "aH": 20,
+   "aW": 65,
+   "liPad": "8px/8px",
+   "aDisplay": "inline"
+  },
+  {
+   "text": "+977 61 460 000",
+   "liH": 42.3,
+   "aH": 20,
+   "aW": 137,
+   "liPad": "8px/8px",
+   "aDisplay": "inline"
+  },
+  {
+   "text": "hello@himalchiya.example",
+   "liH": 42.3,
+   "aH": 20,
+   "aW": 213,
+   "liPad": "8px/8px",
+   "aDisplay": "inline"
+  },
+  {
+   "text": "Open seven days a week",
+   "liH": 42.3,
+   "aH": null,
+   "aW": null,
+   "liPad": "8px/8px",
+   "aDisplay": null
+  }
+ ],
+ "qa03_360_detail": {
+  "inset": "10px -10px -10px 10px",
+  "frameBottom": 849,
+  "captionTop": 877,
+  "gap": 28
+ },
+ "qa03_1280_detail": {
+  "inset": "12px -12px -12px 12px",
+  "frameBottom": 790,
+  "captionTop": 818,
+  "gap": 28,
+  "captionText": "A glass of masala tea on a wooden table."
+ }
+}

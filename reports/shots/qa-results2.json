@@ -1,0 +1,79 @@
+{
+  "home_perf_1280": {
+    "lcp_ms": null,
+    "cls": null,
+    "err": null
+  },
+  "dark_focus_focusMethod": {
+    "text": "See the menu",
+    "fv": true,
+    "outline": "3px solid rgb(165, 47, 22)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(16, 36, 26)"
+  },
+  "dark_focus_keyboard": {
+    "tab_index": 16,
+    "text": "See the menu",
+    "fv": true,
+    "ow": "3px",
+    "os": "solid",
+    "oc": "rgb(165, 47, 22)"
+  },
+  "skip_link": {
+    "focused_rect": {
+      "top": 12,
+      "left": 16,
+      "width": 197,
+      "height": 50.34375,
+      "text": "Skip to main content"
+    },
+    "after_enter_url": "http://127.0.0.1:8124/index.html#main",
+    "main_focus_or_scrollY": {
+      "sy": 98,
+      "hash": "#main",
+      "activeTag": "BODY"
+    }
+  },
+  "menu_hot_teas": {
+    "url": "http://127.0.0.1:8124/menu.html#hot-teas",
+    "sy": 2583,
+    "hash": "#hot-teas"
+  },
+  "contact_message_anchor": {
+    "url": "http://127.0.0.1:8124/contact.html#message",
+    "sy": 4501,
+    "hash": "#message"
+  },
+  "menu_open_360_overflow": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360,
+    "navRect": {
+      "left": 0,
+      "right": 360,
+      "top": 96.6875,
+      "width": 360
+    }
+  },
+  "clipped_controls_360": {
+    "index": [],
+    "menu": [],
+    "contact": []
+  },
+  "form_partial_name_only": {
+    "activeId": "field-contact",
+    "contactErr": "Please give a phone number or email where we can reply.",
+    "msgErr": "Please write a short message.",
+    "status": "Some fields still need attention. Please check the notes above each field."
+  },
+  "form_input_clears_error": {
+    "contactErr": "",
+    "contactInvalid": "false"
+  },
+  "form_group_valid": {
+    "status": "Your email app will open with the message ready to send. Press send there to deliver it. You can also call us at +977 61 460 000.",
+    "mailto_failed_urls": [
+      "mailto:hello@himalchiya.example?subject=Group%20order%20question&body=This%20message%20is%20about%20a%20group%20order.%0AName%3A%20QA%20Tester%0AReply%20to%3A%20qa%40example.com%0A%0AGroup%20of%20ten%20please."
+    ]
+  }
+}

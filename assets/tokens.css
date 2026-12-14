@@ -1,0 +1,35 @@
+/* Design tokens for Himal Chiya. Change colours, type and spacing here only. */
+:root {
+  --color-page: #ffffff;
+  --color-dark: #10241a;
+  --color-ink: #17211b;
+  --color-soft: #3f5046;
+  --color-action: #14532d;
+  --color-action-hover: #0d3d21;
+  --color-stamp: #a52f16;
+  --color-line: #d9ded9;
+  --color-on-dark-soft: #cfe0d4;
+  --color-input-border: #6b7f6e;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-control: 6px;
+  --width-wrap: 1180px;
+  --width-reading: 52rem;
+  --width-label: 210px;
+  --width-steam-art: 260px;
+  --offset-sticky: 112px;
+  --size-check: 22px;
+  --motion-fast: 160ms;
+}

@@ -1,0 +1,224 @@
+{
+  "index": {
+    "year": "2026",
+    "aria_current": [
+      "Home->index.html"
+    ],
+    "small_targets": [
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Home",
+        "w": 48,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Menu",
+        "w": 45,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Contact",
+        "w": 65,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "+977 61 460 000",
+        "w": 137,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "hello@himalchiya.example",
+        "w": 213,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Gaurav Dhwaj Khadka",
+        "w": 149,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Vyacheslav Argenberg",
+        "w": 154,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Iamavinashk",
+        "w": 84,
+        "h": 17
+      }
+    ],
+    "toggle_rect": {
+      "w": 112.78125,
+      "h": 72.6875
+    }
+  },
+  "menu": {
+    "year": "2026",
+    "aria_current": [
+      "Menu->menu.html"
+    ],
+    "small_targets": [
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Home",
+        "w": 48,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Menu",
+        "w": 45,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Contact",
+        "w": 65,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "+977 61 460 000",
+        "w": 137,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "hello@himalchiya.example",
+        "w": 213,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Gaurav Dhwaj Khadka",
+        "w": 149,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Vyacheslav Argenberg",
+        "w": 154,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Iamavinashk",
+        "w": 84,
+        "h": 17
+      }
+    ],
+    "toggle_rect": null
+  },
+  "contact": {
+    "year": "2026",
+    "aria_current": [
+      "Contact->contact.html"
+    ],
+    "small_targets": [
+      {
+        "tag": "INPUT",
+        "id": "field-group",
+        "text": "",
+        "w": 22,
+        "h": 22
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Home",
+        "w": 48,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Menu",
+        "w": 45,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Contact",
+        "w": 65,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "+977 61 460 000",
+        "w": 137,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "hello@himalchiya.example",
+        "w": 213,
+        "h": 20
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Gaurav Dhwaj Khadka",
+        "w": 149,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Vyacheslav Argenberg",
+        "w": 154,
+        "h": 17
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "text": "Iamavinashk",
+        "w": 84,
+        "h": 17
+      }
+    ],
+    "toggle_rect": null
+  },
+  "mobile_open_nav_targets": [
+    {
+      "text": "Home",
+      "w": 328,
+      "h": 56
+    },
+    {
+      "text": "Menu",
+      "w": 328,
+      "h": 56
+    },
+    {
+      "text": "Contact",
+      "w": 328,
+      "h": 56
+    }
+  ]
+}

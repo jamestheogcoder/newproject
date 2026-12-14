@@ -1,0 +1,1319 @@
+{
+  "widths": {
+    "index": {
+      "360": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "430": {
+        "innerWidth": 430,
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "768": {
+        "innerWidth": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1280": {
+        "innerWidth": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      }
+    },
+    "menu": {
+      "360": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "430": {
+        "innerWidth": 430,
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "768": {
+        "innerWidth": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1280": {
+        "innerWidth": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      }
+    },
+    "contact": {
+      "360": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "430": {
+        "innerWidth": 430,
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "768": {
+        "innerWidth": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1280": {
+        "innerWidth": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      },
+      "1440": {
+        "innerWidth": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "overflowCount": 0,
+        "overflow": [],
+        "console": [],
+        "net": []
+      }
+    }
+  },
+  "interactions": {
+    "menu_initial": {
+      "visible": true,
+      "aria": "false",
+      "text": "Open menu",
+      "nav_visible": false
+    },
+    "menu_after_open_click": {
+      "aria": "true",
+      "text": "Close menu",
+      "nav_visible": true,
+      "header_class": "site-header nav-open"
+    },
+    "menu_after_escape": {
+      "aria": "false",
+      "text": "Open menu",
+      "nav_visible": false,
+      "focused": "nav-toggle|Open menu"
+    },
+    "menu_after_keyboard_enter_on_toggle": {
+      "aria": "true",
+      "text": "Close menu",
+      "nav_visible": true
+    },
+    "nav_mobile_menu_to_menu": {
+      "url": "http://127.0.0.1:8124/menu.html",
+      "title": "Menu | Himal Chiya Tea Shop Pokhara",
+      "h1": "The menu board"
+    },
+    "desktop_toggle_visible_menu_page": false,
+    "nav_desktop_menu_to_contact": {
+      "url": "http://127.0.0.1:8124/contact.html",
+      "title": "Contact Himal Chiya | Tea Shop in Pokhara",
+      "h1": "Visit, call, or write to us."
+    },
+    "nav_desktop_contact_to_home": {
+      "url": "http://127.0.0.1:8124/index.html",
+      "title": "Himal Chiya | Tea Shop in Pokhara",
+      "h1": "Tea in Pokhara, made one cup at a time."
+    },
+    "details_before": {
+      "count": 4,
+      "open": null,
+      "answer_visible": false
+    },
+    "details_after_click": {
+      "open_attr": true,
+      "answer_visible": true,
+      "answer_text": "Yes. Ask for a takeaway cup at the counter."
+    },
+    "details_after_second_click": {
+      "open_attr": false
+    },
+    "details_menu": {
+      "count": 4,
+      "open_after_click": true,
+      "answer_visible": true
+    },
+    "details_contact": {
+      "count": 4,
+      "open_after_click": true,
+      "answer_visible": true
+    },
+    "tab_sequence_home_1280": [
+      {
+        "tag": "A",
+        "cls": "skip-link",
+        "text": "Skip to main content",
+        "href": "http://127.0.0.1:8124/index.html#main",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "brand",
+        "text": "Himal Chiya\n        Pokhara",
+        "href": "http://127.0.0.1:8124/index.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Home",
+        "href": "http://127.0.0.1:8124/index.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Menu",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Contact",
+        "href": "http://127.0.0.1:8124/contact.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "See the menu",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn btn-quiet",
+        "text": "Find the shop",
+        "href": "http://127.0.0.1:8124/contact.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "See full menu",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn btn-quiet",
+        "text": "See snack prices",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "Open in maps",
+        "href": "https://www.google.com/maps/search/?api=1&query=Lake+Side+Road+Pokhara",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      }
+    ],
+    "steam_home_1280": {
+      "animationName": "steam-rise",
+      "animationDuration": "3s",
+      "animationIterationCount": "infinite"
+    },
+    "tab_sequence_home_360b": [
+      {
+        "tag": "A",
+        "cls": "skip-link",
+        "text": "Skip to main content",
+        "href": "http://127.0.0.1:8124/index.html#main",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "brand",
+        "text": "Himal Chiya\n        Pokhara",
+        "href": "http://127.0.0.1:8124/index.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "nav-toggle",
+        "text": "Open menu",
+        "href": "",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "See the menu",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn btn-quiet",
+        "text": "Find the shop",
+        "href": "http://127.0.0.1:8124/contact.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "See full menu",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn btn-quiet",
+        "text": "See snack prices",
+        "href": "http://127.0.0.1:8124/menu.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn",
+        "text": "Open in maps",
+        "href": "https://www.google.com/maps/search/?api=1&query=Lake+Side+Road+Pokhara",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "A",
+        "cls": "btn btn-quiet",
+        "text": "Contact details",
+        "href": "http://127.0.0.1:8124/contact.html",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Can I take tea away?",
+        "href": "",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineColor": "rgb(165, 47, 22)",
+        "matchesFocusVisible": true
+      }
+    ],
+    "steam_home_360b": {
+      "animationName": "steam-rise",
+      "animationDuration": "3s",
+      "animationIterationCount": "infinite"
+    },
+    "form_empty_submit": {
+      "nameErr": "Please tell us your name.",
+      "contactErr": "Please give a phone number or email where we can reply.",
+      "msgErr": "Please write a short message.",
+      "status": "Some fields still need attention. Please check the notes above each field.",
+      "activeId": "field-name",
+      "nameInvalid": "true",
+      "contactInvalid": "true",
+      "msgInvalid": "true",
+      "url": "http://127.0.0.1:8124/contact.html"
+    },
+    "mailto_patch_note": "patch attempt skipped - location props: valueOf,ancestorOrigins,href,origin,protocol",
+    "form_valid_submit": {
+      "status": "Your email app will open with the message ready to send. Press send there to deliver it. You can also call us at +977 61 460 000.",
+      "nameErr": "",
+      "url": "http://127.0.0.1:8124/contact.html",
+      "activeId": ""
+    },
+    "mailto_attempts_captured": [
+      "NAV:http://127.0.0.1:8124/contact.html"
+    ],
+    "tab_sequence_contact_360": [
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "skip-link",
+        "text": "Skip to main content",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "brand",
+        "text": "Himal Chiya\n        Pokhara",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "cls": "nav-toggle",
+        "text": "Open menu",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "btn",
+        "text": "Call the shop",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "btn btn-quiet",
+        "text": "Write a message",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "text": "+977 61 460 000",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "text": "hello@himalchiya.example",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "btn",
+        "text": "Open in maps",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "INPUT",
+        "id": "field-name",
+        "cls": "",
+        "text": "",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "INPUT",
+        "id": "field-contact",
+        "cls": "",
+        "text": "",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "field-message",
+        "cls": "",
+        "text": "",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "INPUT",
+        "id": "field-group",
+        "cls": "",
+        "text": "",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "cls": "btn",
+        "text": "Send message",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      },
+      {
+        "tag": "SUMMARY",
+        "id": "",
+        "cls": "",
+        "text": "How fast will you reply?",
+        "fv": true,
+        "ow": "3px",
+        "os": "solid",
+        "oc": "rgb(165, 47, 22)"
+      }
+    ],
+    "reduced_motion_emulated": {
+      "steamAnimationName": "none",
+      "steamOpacity": "0.9",
+      "steamDuration": "0s",
+      "mediaReduceMatch": true
+    },
+    "console_all_360session": [],
+    "network_all_360session": [
+      "FAILED mailto:hello@himalchiya.example?subject=Message%20from%20the%20website&body=This%20message%20is%20about%20a%20visit.%0AName%3A%20QA%20Tester%0AReply%20to%3A%20qa%40example.com%0A%0ATwo%20milk%20teas%20please. net::ERR_ABORTED"
+    ]
+  },
+  "console": [],
+  "network": [],
+  "headings": {
+    "index": {
+      "h1": 1,
+      "headings": [
+        {
+          "lvl": "H1",
+          "text": "Tea in Pokhara, made one cup at a time."
+        },
+        {
+          "lvl": "H2",
+          "text": "How ordering works"
+        },
+        {
+          "lvl": "H3",
+          "text": "Come to the counter"
+        },
+        {
+          "lvl": "H3",
+          "text": "Say what you want"
+        },
+        {
+          "lvl": "H3",
+          "text": "Pay, then sit"
+        },
+        {
+          "lvl": "H2",
+          "text": "From the tea board"
+        },
+        {
+          "lvl": "H2",
+          "text": "A small stall, in three pictures"
+        },
+        {
+          "lvl": "H2",
+          "text": "Not sure what to pick?"
+        },
+        {
+          "lvl": "H2",
+          "text": "Snacks to go with tea"
+        },
+        {
+          "lvl": "H3",
+          "text": "Sel roti"
+        },
+        {
+          "lvl": "H3",
+          "text": "Vegetable pakoda"
+        },
+        {
+          "lvl": "H3",
+          "text": "Bun"
+        },
+        {
+          "lvl": "H3",
+          "text": "Tea biscuits"
+        },
+        {
+          "lvl": "H2",
+          "text": "Is this stall for you?"
+        },
+        {
+          "lvl": "H3",
+          "text": "Yes, if you want"
+        },
+        {
+          "lvl": "H3",
+          "text": "Maybe not, if you want"
+        },
+        {
+          "lvl": "H2",
+          "text": "Opening hours"
+        },
+        {
+          "lvl": "H2",
+          "text": "Find the stall"
+        },
+        {
+          "lvl": "H2",
+          "text": "Common questions"
+        },
+        {
+          "lvl": "H2",
+          "text": "Come for one cup"
+        }
+      ],
+      "title": "Himal Chiya | Tea Shop in Pokhara",
+      "images": [
+        {
+          "src": "assets/img/hero-tea.jpg",
+          "alt": "Glass cup of masala tea with a spoon on a wooden table",
+          "nw": 1000,
+          "nh": 1334,
+          "complete": true,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/img/cup-top.jpg",
+          "alt": "Cup of tea seen from above on a tiled table",
+          "nw": 900,
+          "nh": 1200,
+          "complete": true,
+          "loading": "lazy"
+        },
+        {
+          "src": "assets/img/hero-tea.jpg",
+          "alt": "Glass of masala tea on a wooden table",
+          "nw": 1000,
+          "nh": 1334,
+          "complete": true,
+          "loading": "lazy"
+        },
+        {
+          "src": "assets/img/lake-mist.jpg",
+          "alt": "Pokhara lake and hills in morning mist",
+          "nw": 1200,
+          "nh": 800,
+          "complete": true,
+          "loading": "lazy"
+        },
+        {
+          "src": "assets/img/lake-mist.jpg",
+          "alt": "Hills and lake around Pokhara in soft morning light",
+          "nw": 1200,
+          "nh": 800,
+          "complete": false,
+          "loading": "lazy"
+        }
+      ],
+      "links": [
+        {
+          "href": "#main",
+          "text": "Skip to main content"
+        },
+        {
+          "href": "index.html",
+          "text": "Himal Chiya\n        Pokhara"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "menu.html",
+          "text": "See the menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Find the shop"
+        },
+        {
+          "href": "menu.html",
+          "text": "See full menu"
+        },
+        {
+          "href": "menu.html",
+          "text": "See snack prices"
+        },
+        {
+          "href": "https://www.google.com/maps/search/?api=1&query=Lake+Side+Road+Pokhara",
+          "text": "Open in maps"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact details"
+        },
+        {
+          "href": "menu.html",
+          "text": "See the menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact us"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "+977 61 460 000"
+        },
+        {
+          "href": "mailto:hello@himalchiya.example",
+          "text": "hello@himalchiya.example"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Mix_Masala_Tea.jpg",
+          "text": "Gaurav Dhwaj Khadka"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg",
+          "text": "Ganesh Mohan T"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Pokhara,_Lake,_Nepal.jpg",
+          "text": "Vyacheslav Argenberg"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg",
+          "text": "Iamavinashk"
+        }
+      ],
+      "timing": {
+        "responseEnd": 3.5,
+        "domContentLoaded": 115,
+        "load": 187.59999999962747,
+        "transferSize": 16156,
+        "encodedBodySize": 15856,
+        "resources": [
+          {
+            "name": "fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap",
+            "transfer": 939,
+            "encoded": 639,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/tokens.css",
+            "transfer": 1024,
+            "encoded": 724,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/styles.css",
+            "transfer": 18639,
+            "encoded": 18339,
+            "initiator": "link"
+          },
+          {
+            "name": "img/hero-tea.jpg",
+            "transfer": 202502,
+            "encoded": 202202,
+            "initiator": "img"
+          },
+          {
+            "name": "assets/site.js",
+            "transfer": 4259,
+            "encoded": 3959,
+            "initiator": "script"
+          },
+          {
+            "name": "img/cup-top.jpg",
+            "transfer": 144371,
+            "encoded": 144071,
+            "initiator": "img"
+          },
+          {
+            "name": "img/lake-mist.jpg",
+            "transfer": 96688,
+            "encoded": 96388,
+            "initiator": "img"
+          }
+        ]
+      }
+    },
+    "menu": {
+      "h1": 1,
+      "headings": [
+        {
+          "lvl": "H1",
+          "text": "The menu board"
+        },
+        {
+          "lvl": "H2",
+          "text": "How to order"
+        },
+        {
+          "lvl": "H3",
+          "text": "Tell us your tea"
+        },
+        {
+          "lvl": "H3",
+          "text": "Tell us your taste"
+        },
+        {
+          "lvl": "H3",
+          "text": "Pay at the counter"
+        },
+        {
+          "lvl": "H2",
+          "text": "Hot teas"
+        },
+        {
+          "lvl": "H2",
+          "text": "Cold drinks"
+        },
+        {
+          "lvl": "H2",
+          "text": "Snacks with tea"
+        },
+        {
+          "lvl": "H3",
+          "text": "Sel roti"
+        },
+        {
+          "lvl": "H3",
+          "text": "Vegetable pakoda"
+        },
+        {
+          "lvl": "H3",
+          "text": "Boiled egg"
+        },
+        {
+          "lvl": "H3",
+          "text": "Bun"
+        },
+        {
+          "lvl": "H3",
+          "text": "Tea biscuits"
+        },
+        {
+          "lvl": "H2",
+          "text": "What you pay for"
+        },
+        {
+          "lvl": "H2",
+          "text": "Make it yours"
+        },
+        {
+          "lvl": "H3",
+          "text": "Less sugar"
+        },
+        {
+          "lvl": "H3",
+          "text": "More ginger"
+        },
+        {
+          "lvl": "H3",
+          "text": "Extra milk"
+        },
+        {
+          "lvl": "H3",
+          "text": "No milk"
+        },
+        {
+          "lvl": "H3",
+          "text": "Takeaway cup"
+        },
+        {
+          "lvl": "H3",
+          "text": "Not sure?"
+        },
+        {
+          "lvl": "H2",
+          "text": "Good to know"
+        },
+        {
+          "lvl": "H2",
+          "text": "Hungry, or just thirsty?"
+        }
+      ],
+      "title": "Menu | Himal Chiya Tea Shop Pokhara",
+      "images": [
+        {
+          "src": "assets/img/cup-top.jpg",
+          "alt": "Cup of tea seen from above",
+          "nw": 900,
+          "nh": 1200,
+          "complete": true,
+          "loading": "auto"
+        }
+      ],
+      "links": [
+        {
+          "href": "#main",
+          "text": "Skip to main content"
+        },
+        {
+          "href": "index.html",
+          "text": "Himal Chiya\n        Pokhara"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "#hot-teas",
+          "text": "See hot teas"
+        },
+        {
+          "href": "contact.html",
+          "text": "Visit the shop"
+        },
+        {
+          "href": "contact.html",
+          "text": "Visit the shop"
+        },
+        {
+          "href": "contact.html#message",
+          "text": "Ask a question"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "+977 61 460 000"
+        },
+        {
+          "href": "mailto:hello@himalchiya.example",
+          "text": "hello@himalchiya.example"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Mix_Masala_Tea.jpg",
+          "text": "Gaurav Dhwaj Khadka"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg",
+          "text": "Ganesh Mohan T"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Pokhara,_Lake,_Nepal.jpg",
+          "text": "Vyacheslav Argenberg"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg",
+          "text": "Iamavinashk"
+        }
+      ],
+      "timing": {
+        "responseEnd": 12.199999999720603,
+        "domContentLoaded": 186.29999999981374,
+        "load": 307.5,
+        "transferSize": 15603,
+        "encodedBodySize": 15303,
+        "resources": [
+          {
+            "name": "fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap",
+            "transfer": 939,
+            "encoded": 639,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/tokens.css",
+            "transfer": 1024,
+            "encoded": 724,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/styles.css",
+            "transfer": 18639,
+            "encoded": 18339,
+            "initiator": "link"
+          },
+          {
+            "name": "img/cup-top.jpg",
+            "transfer": 144371,
+            "encoded": 144071,
+            "initiator": "img"
+          },
+          {
+            "name": "assets/site.js",
+            "transfer": 4259,
+            "encoded": 3959,
+            "initiator": "script"
+          }
+        ]
+      }
+    },
+    "contact": {
+      "h1": 1,
+      "headings": [
+        {
+          "lvl": "H1",
+          "text": "Visit, call, or write to us."
+        },
+        {
+          "lvl": "H2",
+          "text": "Shop details"
+        },
+        {
+          "lvl": "H2",
+          "text": "How to find us"
+        },
+        {
+          "lvl": "H3",
+          "text": "Come to Lake Side Road"
+        },
+        {
+          "lvl": "H3",
+          "text": "Look for the tea board"
+        },
+        {
+          "lvl": "H3",
+          "text": "Still lost?"
+        },
+        {
+          "lvl": "H2",
+          "text": "Opening hours"
+        },
+        {
+          "lvl": "H2",
+          "text": "Send a short message"
+        },
+        {
+          "lvl": "H2",
+          "text": "Tea for a group"
+        },
+        {
+          "lvl": "H3",
+          "text": "Ask one day ahead"
+        },
+        {
+          "lvl": "H3",
+          "text": "Tell us the basics"
+        },
+        {
+          "lvl": "H3",
+          "text": "We confirm the price"
+        },
+        {
+          "lvl": "H2",
+          "text": "Before you write"
+        },
+        {
+          "lvl": "H2",
+          "text": "See you at the counter"
+        }
+      ],
+      "title": "Contact Himal Chiya | Tea Shop in Pokhara",
+      "images": [
+        {
+          "src": "assets/img/lake-sunset.jpg",
+          "alt": "Boats on Phewa Lake in Pokhara at sunset",
+          "nw": 1200,
+          "nh": 800,
+          "complete": true,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/img/lake-mist.jpg",
+          "alt": "Hills and lake around Pokhara in morning mist",
+          "nw": 1200,
+          "nh": 800,
+          "complete": true,
+          "loading": "lazy"
+        }
+      ],
+      "links": [
+        {
+          "href": "#main",
+          "text": "Skip to main content"
+        },
+        {
+          "href": "index.html",
+          "text": "Himal Chiya\n        Pokhara"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "Call the shop"
+        },
+        {
+          "href": "#message",
+          "text": "Write a message"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "+977 61 460 000"
+        },
+        {
+          "href": "mailto:hello@himalchiya.example",
+          "text": "hello@himalchiya.example"
+        },
+        {
+          "href": "https://www.google.com/maps/search/?api=1&query=Lake+Side+Road+Pokhara",
+          "text": "Open in maps"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "Call the shop"
+        },
+        {
+          "href": "menu.html",
+          "text": "See the menu"
+        },
+        {
+          "href": "index.html",
+          "text": "Home"
+        },
+        {
+          "href": "menu.html",
+          "text": "Menu"
+        },
+        {
+          "href": "contact.html",
+          "text": "Contact"
+        },
+        {
+          "href": "tel:+97761460000",
+          "text": "+977 61 460 000"
+        },
+        {
+          "href": "mailto:hello@himalchiya.example",
+          "text": "hello@himalchiya.example"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Mix_Masala_Tea.jpg",
+          "text": "Gaurav Dhwaj Khadka"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg",
+          "text": "Ganesh Mohan T"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Pokhara,_Lake,_Nepal.jpg",
+          "text": "Vyacheslav Argenberg"
+        },
+        {
+          "href": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg",
+          "text": "Iamavinashk"
+        }
+      ],
+      "timing": {
+        "responseEnd": 3.5,
+        "domContentLoaded": 124.10000000009313,
+        "load": 160.10000000009313,
+        "transferSize": 13436,
+        "encodedBodySize": 13136,
+        "resources": [
+          {
+            "name": "fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap",
+            "transfer": 939,
+            "encoded": 639,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/tokens.css",
+            "transfer": 1024,
+            "encoded": 724,
+            "initiator": "link"
+          },
+          {
+            "name": "assets/styles.css",
+            "transfer": 18639,
+            "encoded": 18339,
+            "initiator": "link"
+          },
+          {
+            "name": "img/lake-sunset.jpg",
+            "transfer": 58636,
+            "encoded": 58336,
+            "initiator": "img"
+          },
+          {
+            "name": "assets/site.js",
+            "transfer": 4259,
+            "encoded": 3959,
+            "initiator": "script"
+          },
+          {
+            "name": "img/lake-mist.jpg",
+            "transfer": 96688,
+            "encoded": 96388,
+            "initiator": "img"
+          }
+        ]
+      }
+    }
+  },
+  "images": {},
+  "timing": {},
+  "links": []
+}

@@ -18,7 +18,7 @@ Click the extension icon and set:
 - **Base URL** — OpenAI-compatible base, e.g. `https://api.openai.com/v1` or any compatible proxy/provider
 - **API key** — stored locally in `chrome.storage.local`
 - **Model** — e.g. `gpt-4o-mini` or your preferred model
-- **Behavior** — enabled, auto-solve, auto-run course, skip donation ad, close preview modal, use answer key, humanize pacing, max repair attempts
+- **Behavior** — enabled, auto-solve, auto-run course, stop at exam, skip donation ad, close preview modal, use answer key, humanize pacing, max repair attempts
 
 Use **Test connection** to verify the endpoint from the background service worker.
 
@@ -33,7 +33,7 @@ Use **Test connection** to verify the endpoint from the background service worke
 - **Coding (`0, 1, 14, 20, 25, 26, 27`)** — closes preview modal, generates full file contents with AI, pastes into Monaco (synthetic paste + clipboard/execCommand fallbacks, multi-file tabs), runs `Check Your Code`, reads test results or workshop hint, repairs with AI until passing, then `Submit and continue`.
 - **URL cert projects (`3, 4`)** — skeleton: submits a filled `#solution` URL; if empty, generates project code via AI and stores it in `sessionStorage` for hosting.
 - **Signed-in progress checks** — fetches `/user/session-user` (page-origin, cookies included), merges `pageContext.challengeMeta` (`id`, `dashedName`, `chapter`, `module`, `nextChallengePath`) into challenge data, skips already-completed challenges in auto-run, and polls server progress after each submit.
-- **Course runner** — `Run course from here` works from a challenge or a superblock landing page: builds the ordered queue from superblock page-data (`allChallengeNode.nodes`, ordered curriculum; `allSuperBlockStructure` grouping), skips completed challenges, navigates to the next uncompleted challenge, and stops before exams (`stopAtExam`) or at the end of the superblock.
+- **Course runner** — `Auto Solve` and `Run course from here` work from a challenge or a superblock landing page: builds the ordered queue from superblock page-data (`allChallengeNode.nodes`, ordered curriculum; `allSuperBlockStructure` grouping), skips completed challenges, navigates to the next uncompleted challenge, skips unsupported challenges (logging a warning), and keeps going until it stops before an exam (`stopAtExam`) or at the end of the superblock.
 - **Verify course** — audits the current superblock against `completedChallenges` (or this tab's local solved list when signed out), reports completed/remaining counts and per-block missing groups in the popup and activity log.
 - **Popup skipper** — hides donation ad overlay and auto-clicks `Ask me later` when available; auto-closes preview modal; basic mobile-app modal dismiss.
 - **Exam (`30`)** — recognized as a stop point.

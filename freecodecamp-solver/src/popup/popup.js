@@ -25,6 +25,7 @@
     enabled: $('enabled'),
     autoSolve: $('autoSolve'),
     autoRunCourse: $('autoRunCourse'),
+    stopAtExam: $('stopAtExam'),
     skipDonationAd: $('skipDonationAd'),
     closePreviewModal: $('closePreviewModal'),
     useAnswerKey: $('useAnswerKey'),
@@ -57,6 +58,7 @@
     els.enabled.checked = b.enabled !== false;
     els.autoSolve.checked = b.autoSolve !== false;
     els.autoRunCourse.checked = !!b.autoRunCourse;
+    els.stopAtExam.checked = b.stopAtExam !== false;
     els.skipDonationAd.checked = b.skipDonationAd !== false;
     els.closePreviewModal.checked = b.closePreviewModal !== false;
     els.useAnswerKey.checked = b.useAnswerKey !== false;
@@ -80,6 +82,7 @@
         enabled: els.enabled.checked,
         autoSolve: els.autoSolve.checked,
         autoRunCourse: els.autoRunCourse.checked,
+        stopAtExam: els.stopAtExam.checked,
         skipDonationAd: els.skipDonationAd.checked,
         closePreviewModal: els.closePreviewModal.checked,
         useAnswerKey: els.useAnswerKey.checked,
@@ -182,7 +185,7 @@
     if (state.courseRun && state.courseRun.active) bits.push('course run active');
     els.tabMeta.textContent = bits.filter(Boolean).join(' · ') || (state.pathname || '');
     els.solveBtn.disabled = active;
-    els.solveBtn.textContent = active ? 'Solving…' : 'Solve current page';
+    els.solveBtn.textContent = active ? 'Solving…' : 'Auto Solve';
     els.pauseBtn.disabled = !active;
     els.pauseBtn.textContent = paused ? 'Resume' : 'Pause';
     els.stopBtn.disabled = !active && !(state.courseRun && state.courseRun.active);
@@ -318,7 +321,7 @@
   function wireEvents() {
     const autoSaveIds = [
       'baseUrl', 'apiKey', 'model', 'temperature', 'maxTokens',
-      'enabled', 'autoSolve', 'autoRunCourse', 'skipDonationAd',
+      'enabled', 'autoSolve', 'autoRunCourse', 'stopAtExam', 'skipDonationAd',
       'closePreviewModal', 'useAnswerKey', 'humanize', 'maxRepairAttempts'
     ];
     for (const id of autoSaveIds) {

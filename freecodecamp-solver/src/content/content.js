@@ -110,8 +110,12 @@
   }
 
   function requestStop() {
+    // Always clear the persisted course run so a stop between page
+    // navigations does not silently resume on the next page.
+    if (NS.course && NS.course.clearCourseRun) NS.course.clearCourseRun();
     if (!runtime.active) {
-      setStatus('Idle', 'idle');
+      setStatus('Stopped', 'warn');
+      log('info', 'Stop requested (course run cleared)');
       return;
     }
     runtime.stopped = true;
@@ -119,7 +123,6 @@
     NS.hud.setPaused(false);
     setStatus('Stopping…', 'warn');
     log('info', 'Stop requested');
-    if (NS.course && NS.course.clearCourseRun) NS.course.clearCourseRun();
   }
 
   function createJob(challenge, route) {
@@ -261,14 +264,15 @@
     location.assign(decision.next.slug);
   }
 
-  async function startCourseRun() {
+  async function startCourseRun(options) {
+    const opts = options || {};
     const route = NS.pageData.getRouteInfo();
     if (!route || !route.superblock) throw new Error('Open a freeCodeCamp Learn page first');
     NS.settings = await Shared.storage.getSettings();
     NS.course.setCourseRun(route.superblock);
 
     if (route.isChallenge) {
-      runPage(false, { fromCourse: true }).catch((err) => log('error', err.message || String(err)));
+      runPage(!!opts.force, { fromCourse: true }).catch((err) => log('error', err.message || String(err)));
       return { ok: true, started: true, superblock: route.superblock };
     }
 
@@ -360,6 +364,10 @@
     if (!adapter) {
       log('warn', `No adapter for ${NS.pageData.kindLabel(kind)} (challengeType ${challenge.challengeType}).`);
       setStatus(`${NS.pageData.kindLabel(kind)} not supported yet`, 'warn');
+      if (autoRun && NS.course && !runtime.stopped) {
+        log('info', `Skipping unsupported challenge: ${title}`);
+        await advanceCourse(route, challenge, true);
+      }
       return;
     }
 
@@ -413,7 +421,7 @@
           const check = await verifyServerProgress(challenge, title);
           if (check.verified) log('info', `Server progress confirmed: ${title}`);
         }
-        if (autoRun && NS.course) {
+        if (autoRun && NS.course && !runtime.stopped) {
           await advanceCourse(route, challenge, false);
         }
       }
@@ -425,6 +433,14 @@
         const message = error && error.message ? error.message : String(error);
         log('error', `Failed: ${message}`);
         setStatus('Error (see popup logs)', 'error');
+        if (autoRun && NS.course && challenge && !runtime.stopped) {
+          log('warn', `Continuing to next challenge after error: ${title}`);
+          try {
+            await advanceCourse(route, challenge, true);
+          } catch (_) {
+            // keep the error status if advancing also fails
+          }
+        }
       }
     } finally {
       runtime.active = false;
@@ -522,11 +538,12 @@
           return undefined;
         }
         unmarkSolved(location.pathname);
-        // Manual solve overrides course/skip logic.
-        if (NS.course) NS.course.clearCourseRun();
-        runPage(true, { manual: true }).catch((err) => log('error', err.message || String(err)));
-        sendResponse({ ok: true, started: true });
-        return undefined;
+        // Auto Solve starts (or resumes) a course-wide run from this page and
+        // keeps going until the stop condition (exam/end/needs-human).
+        startCourseRun({ force: true })
+          .then((res) => sendResponse(Object.assign({ started: true }, res)))
+          .catch((err) => sendResponse({ ok: false, error: err && err.message ? err.message : String(err) }));
+        return true;
       }
       if (msg.type === MESSAGE.PAUSE) {
         if (runtime.active) togglePause();

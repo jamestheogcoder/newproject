@@ -66,14 +66,15 @@
     const Shared = globalThis.FCCSolverShared;
     const T = Shared.CHALLENGE_TYPES;
     if (!challenge) return 'unknown';
-    const type = challenge.challengeType;
+    const type = Number(challenge.challengeType);
     const label = challenge.blockLabel;
+    const hasEditorFiles = Array.isArray(challenge.challengeFiles) && challenge.challengeFiles.length > 0;
     if (Shared.QUIZ_TYPES.includes(type)) return 'quiz';
     if (Shared.LECTURE_TYPES.includes(type) || label === 'lecture') return 'lecture';
     if (Shared.REVIEW_TYPES.includes(type) || label === 'review') return 'review';
-    if (Shared.EDITOR_CHALLENGE_TYPES.includes(type) || label === 'workshop' || label === 'lab') return 'coding';
     if (Shared.URL_PROJECT_TYPES.includes(type)) return 'project-url';
     if (Shared.EXAM_TYPES.includes(type) || label === 'exam') return 'exam';
+    if (Shared.EDITOR_CHALLENGE_TYPES.includes(type) || label === 'workshop' || label === 'lab' || hasEditorFiles) return 'coding';
     if (type === T.html || type === T.js || type === T.python) return 'coding';
     return 'unknown';
   }

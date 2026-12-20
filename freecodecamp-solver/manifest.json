@@ -1,0 +1,67 @@
+{
+  "manifest_version": 3,
+  "name": "freeCodeCamp Solver",
+  "version": "0.2.0",
+  "description": "Solves freeCodeCamp lectures, workshops, labs, quizzes, reviews, and projects with your own AI endpoint, in a human-like way, and skips freeCodeCamp popups.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "clipboardWrite",
+    "clipboardRead"
+  ],
+  "host_permissions": [
+    "https://www.freecodecamp.org/*",
+    "https://api.freecodecamp.org/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "action": {
+    "default_title": "freeCodeCamp Solver",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.freecodecamp.org/learn/*"
+      ],
+      "js": [
+        "src/shared/constants.js",
+        "src/shared/normalize.js",
+        "src/shared/storage.js",
+        "src/shared/messages.js",
+        "src/shared/prompts.js",
+        "src/content/page-data.js",
+        "src/content/user.js",
+        "src/content/course.js",
+        "src/content/humanizer.js",
+        "src/content/dom/modal.js",
+        "src/content/dom/editor.js",
+        "src/content/dom/tests.js",
+        "src/content/popup-skipper.js",
+        "src/content/adapters/lecture.js",
+        "src/content/adapters/review.js",
+        "src/content/adapters/quiz.js",
+        "src/content/adapters/coding.js",
+        "src/content/adapters/project-url.js",
+        "src/content/hud.js",
+        "src/content/content.js"
+      ],
+      "css": [
+        "src/content/styles/hud.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

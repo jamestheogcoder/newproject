@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>freeCodeCamp Solver</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>freeCodeCamp Solver</h1>
+      <p class="subtitle">AI solver for lectures, workshops, labs, quizzes, reviews, and projects</p>
+    </div>
+    <span id="version" class="version"></span>
+  </header>
+
+  <section class="card">
+    <h2>Current page</h2>
+    <div id="tabStatus" class="tab-status">Checking active tab…</div>
+    <div id="tabMeta" class="tab-meta"></div>
+    <div class="button-row">
+      <button id="solveBtn" class="btn btn-primary" type="button">Solve current page</button>
+      <button id="pauseBtn" class="btn" type="button">Pause</button>
+      <button id="stopBtn" class="btn btn-danger" type="button">Stop</button>
+    </div>
+    <div class="button-row course-row">
+      <button id="runCourseBtn" class="btn" type="button" title="Solve this page, then continue through the superblock, skipping completed challenges">Run course from here</button>
+      <button id="verifyCourseBtn" class="btn" type="button" title="Audit completed challenges for this superblock against your freeCodeCamp account">Verify course</button>
+    </div>
+    <div id="courseResult" class="course-result"></div>
+  </section>
+
+  <section class="card">
+    <h2>AI provider</h2>
+    <label class="field">
+      <span>Base URL</span>
+      <input id="baseUrl" type="url" placeholder="https://api.openai.com/v1" autocomplete="off" spellcheck="false" />
+    </label>
+    <label class="field">
+      <span>API key</span>
+      <div class="input-with-toggle">
+        <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false" />
+        <button id="toggleKeyBtn" class="btn btn-small" type="button" title="Show or hide API key">Show</button>
+      </div>
+    </label>
+    <label class="field">
+      <span>Model</span>
+      <input id="model" type="text" placeholder="gpt-4o-mini" autocomplete="off" spellcheck="false" />
+    </label>
+    <div class="grid-2">
+      <label class="field">
+        <span>Temperature</span>
+        <input id="temperature" type="number" min="0" max="2" step="0.1" />
+      </label>
+      <label class="field">
+        <span>Max tokens</span>
+        <input id="maxTokens" type="number" min="256" max="32768" step="256" />
+      </label>
+    </div>
+    <div class="button-row">
+      <button id="testBtn" class="btn" type="button">Test connection</button>
+      <span id="testResult" class="inline-result"></span>
+    </div>
+    <p class="hint">OpenAI-compatible endpoint. Requests are sent from the extension background worker.</p>
+  </section>
+
+  <section class="card">
+    <h2>Behavior</h2>
+    <div class="check-grid">
+      <label class="check"><input id="enabled" type="checkbox" /> <span>Enabled</span></label>
+      <label class="check"><input id="autoSolve" type="checkbox" /> <span>Auto-solve pages</span></label>
+      <label class="check"><input id="autoRunCourse" type="checkbox" /> <span>Auto-run course</span></label>
+      <label class="check"><input id="skipDonationAd" type="checkbox" /> <span>Skip donation ad</span></label>
+      <label class="check"><input id="closePreviewModal" type="checkbox" /> <span>Close preview modal</span></label>
+      <label class="check"><input id="useAnswerKey" type="checkbox" /> <span>Use answer key (MCQs)</span></label>
+    </div>
+    <div class="grid-2">
+      <label class="field">
+        <span>Humanize pacing</span>
+        <select id="humanize">
+          <option value="off">Off (fastest)</option>
+          <option value="fast">Fast</option>
+          <option value="normal">Normal</option>
+          <option value="slow">Slow</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Max repair attempts</span>
+        <input id="maxRepairAttempts" type="number" min="0" max="10" step="1" />
+      </label>
+    </div>
+    <div class="button-row">
+      <button id="saveBtn" class="btn btn-primary" type="button">Save settings</button>
+      <span id="saveResult" class="inline-result"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="logs-header">
+      <h2>Activity log</h2>
+      <button id="clearLogsBtn" class="btn btn-small" type="button">Clear view</button>
+    </div>
+    <div id="logList" class="log-list"><div class="log-empty">No activity yet.</div></div>
+  </section>
+
+  <script src="../shared/constants.js"></script>
+  <script src="../shared/storage.js"></script>
+  <script src="../shared/messages.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
